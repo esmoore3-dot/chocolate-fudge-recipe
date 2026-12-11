@@ -1,0 +1,54 @@
+/* Background color for the whole page */
+body {
+    background-color: floralwhite;
+    font-family: Arial, sans-serif;
+}
+
+/* Main recipe title */
+h1 {
+    text-align: center;
+    color: brown;
+    font-family: Georgia, serif;
+}
+
+/* Recipe picture */
+img {
+    border: 3px solid chocolate;
+    margin: 15px;
+}
+
+/* Section headings */
+h2 {
+    color: saddlebrown;
+    font-family: Georgia, serif;
+}
+
+/* Description section */
+#description {
+    padding: 15px;
+    border: 2px solid tan;
+}
+
+/* Ingredients section */
+.ingredients-section {
+    background-color: wheat;
+    padding: 15px;
+}
+
+/* Ingredient list */
+.ingredients-section li {
+    color: brown;
+}
+
+/* Recipe links */
+a {
+    color: darkred;
+    text-decoration: none;
+}
+
+/* More recipes list */
+#more-recipes ul {
+    list-style-type: none;
+}
+
+/* Paragraph text */

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recipes</title>
+</head>
+<body>
+
+    <h1>Chocolate Fudge</h1>
+
+    <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=600" alt="Rich chocolate dessert">
+
+    <h2>Description</h2>
+
+    <p>
+        Chocolate fudge is a smooth, rich dessert with a deep chocolate flavor.
+        It has a soft, creamy texture that makes every bite delicious.
+    </p>
+
+    <p>
+        This simple homemade recipe uses a few everyday ingredients and
+        does not require complicated baking techniques. It is a sweet treat
+        that can be shared with family and friends during holidays,
+        celebrations, or whenever a chocolate craving strikes.
+    </p>
+
+    <h2>Ingredients</h2>
+
+    <ul>
+        <li>2 cups semi-sweet chocolate chips</li>
+        <li>1 can sweetened condensed milk</li>
+        <li>2 tablespoons unsalted butter</li>
+        <li>1 teaspoon vanilla extract</li>
+        <li>A small pinch of salt</li>
+    </ul>
+
+    <h2>Steps</h2>
+
+    <ol>
+        <li>Prepare an 8-inch square baking dish by lining it with parchment paper.</li>
+        <li>Place the chocolate chips, condensed milk, and butter in a saucepan.</li>
+        <li>Warm the mixture over low heat, stirring until the chocolate has melted and everything is smooth.</li>
+        <li>Remove the saucepan from the heat and mix in the vanilla extract and salt.</li>
+        <li>Pour the chocolate mixture into the prepared baking dish and spread it evenly.</li>
+        <li>Place the dish in the refrigerator for about 2 to 3 hours, or until the fudge becomes firm.</li>
+        <li>Cut into small squares and serve.</li>
+    </ol>
+
+    <h2>More Recipes</h2>
+
+    <ul>
+        <li><a href="#">Homemade Chocolate Chip Cookies</a></li>
+        <li><a href="#">Classic Vanilla Cupcakes</a></li>
+        <li><a href="#">Rich Homemade Brownies</a></li>
+    </ul>
+
+</body>
+</html>
